@@ -10,7 +10,7 @@ ruRU (Russian, русский)
 frFR (French, Français)
 
 **Credits:**
-Volting (For doing French translation!)
-appleexS (For doing Russian translation!)
+- Volting (For doing French translation!)
+- appleexS (For doing Russian translation!)
 
 **This wiki is still work in progress.**
