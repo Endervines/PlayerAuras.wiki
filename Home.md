@@ -1,6 +1,6 @@
-**PlayerAuras Wiki Page**
-This page includes: Translations, Credits
-This page will include: Translations, Credits, Tutorials, Information about this plugin and my other plugins
+### **PlayerAuras Wiki Page**
+**This page includes:** Translations, Credits
+**This page will include:** Translations, Credits, Tutorials, Information about this plugin and my other plugins
 
 **Translations:**
 
