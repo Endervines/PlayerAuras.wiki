@@ -4,10 +4,10 @@ This page will include: Translations, Credits, Tutorials, Information about this
 
 **Translations:**
 
-enUS (English, Standard)
-nlNE (Dutch, Nederlands)
-ruRU (Russian, русский)
-frFR (French, Français)
+- enUS (English, Standard)
+- nlNE (Dutch, Nederlands)
+- ruRU (Russian, русский)
+- frFR (French, Français)
 
 **Credits:**
 - Volting (For doing French translation!)
